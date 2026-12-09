@@ -12,11 +12,11 @@
 
 ## ¿Está obligada tu empresa?
 
-- [x] **250 o más empleados** → obligatorio desde el **17 de junio de 2023**.
+- [x] **250 o más empleados** → obligatorio desde el **13 de junio de 2023**.
 - [x] **Entre 50 y 249 empleados** → obligatorio desde el **1 de diciembre de 2023**.
 - [x] **Cualquier tamaño** si operas en ciertos **sectores regulados** (servicios financieros, prevención del blanqueo de capitales, seguridad del transporte, protección del medioambiente): obligatorio **aunque tengas menos de 50 empleados**.
 
-> **Sanciones (personas jurídicas):** hasta **100.000 €** las leves, **600.000 €** las graves y **1.000.000 €** las muy graves. El organismo competente es la **Autoridad Independiente de Protección al Informante (AAI)**.
+> **Sanciones (personas jurídicas):** hasta **100.000 €** las leves, **600.000 €** las graves y **1.000.000 €** las muy graves. El organismo competente es la **Autoridad Independiente de Protección del Informante (AAI)**.
 
 **Si no estás en ninguno de los tres supuestos**, no estás obligado — pero un canal interno sigue siendo una buena práctica de transparencia que protege la reputación de la empresa.
 
