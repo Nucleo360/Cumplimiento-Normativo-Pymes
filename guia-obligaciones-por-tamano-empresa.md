@@ -58,7 +58,7 @@ Los datos de los empleados —fichajes, nóminas, bajas, direcciones— son dato
 
 ### 5. Protocolo frente al acoso
 
-Obligación que sorprende a casi todas las pymes: **todas las empresas**, con independencia de su tamaño, deben promover condiciones que eviten el acoso sexual y por razón de sexo y arbitrar **procedimientos específicos** para su prevención y para dar cauce a las denuncias (**art. 48 de la [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115)**). No hay umbral de 50: aplica con un solo empleado.
+Obligación que sorprende a casi todas las pymes: **todas las empresas**, con independencia de su tamaño, deben promover condiciones de trabajo que eviten el acoso sexual y el acoso por razón de sexo (**art. 48 de la [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115)**) y arbitrar **procedimientos específicos** para su prevención y para dar cauce a las denuncias (**art. 12.1 de la [LO 10/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630)**). No hay umbral de 50: aplica con un solo empleado.
 
 **Sanción:** según la LISOS.
 
@@ -115,9 +115,9 @@ Con carácter general, en centros de 50 o más trabajadores la representación c
 
 ## A partir de 250 personas trabajadoras
 
-### Canal de denuncias: obligadas desde el 17/06/2023
+### Canal de denuncias: obligadas desde el 13/06/2023
 
-Las empresas de **250 o más personas** fueron el primer grupo obligado por la Ley 2/2023: su plazo venció el **17 de junio de 2023**, casi seis meses antes que el de las medianas. Los requisitos del sistema son los mismos del tramo anterior.
+Las empresas de **250 o más personas** fueron el primer grupo obligado por la Ley 2/2023: su plazo venció el **13 de junio de 2023**, casi seis meses antes que el de las medianas. Los requisitos del sistema son los mismos del tramo anterior.
 
 ### Sectores obligados SIN importar el tamaño
 
@@ -138,7 +138,7 @@ La Ley 2/2023 no solo mira el tamaño. Las entidades de ciertos **sectores regul
 | Calendario laboral y 30 días naturales de vacaciones | Cada año | Todas las empresas | Según LISOS | Art. 38 ET |
 | Acuerdo de trabajo a distancia por escrito | Si hay teletrabajo regular | Todas (si aplica) | Según LISOS | Ley 10/2021 |
 | Canal de denuncias interno | 01/12/2023 | 50–249 personas | Hasta 100.000 / 600.000 / 1.000.000 € | Ley 2/2023 |
-| Canal de denuncias interno | 17/06/2023 | 250+ y sectores regulados (sin umbral) | Hasta 100.000 / 600.000 / 1.000.000 € | Ley 2/2023 |
+| Canal de denuncias interno | 13/06/2023 | 250+ y sectores regulados (sin umbral) | Hasta 100.000 / 600.000 / 1.000.000 € | Ley 2/2023 |
 | Plan de igualdad | Al alcanzar el umbral | 50+ personas | Según LISOS | LO 3/2007 y desarrollo |
 | Comité de empresa (información y consulta) | Al constituirse | Centros de 50+ | Según LISOS | Arts. 62–63 ET |
 
