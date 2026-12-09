@@ -11,6 +11,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.0/); fech
 - Guías de horas extraordinarias, absentismo y KPIs de RRHH.
 - Calendario laboral 2027 (en Markdown y en `.ics`), en cuanto se publique en el BOE la resolución de fiestas laborales.
 
+## [1.4.1] — 2026-12-09
+
+### Fixed
+
+- **Reducción de jornada por cuidado (art. 37.6 ET):** la guía recogía la redacción de la Ley 4/2026, que el Real Decreto-ley 31/2026 sustituyó con efectos del mismo 23 de octubre. Vuelven el cónyuge y la pareja de hecho, y los límites de 18, 23 y 26 años en la reducción por cáncer u otra enfermedad grave; desde el 26 de noviembre se añaden los cuidados paliativos (Real Decreto-ley 42/2026).
+- **Permisos:** permiso por duelo de 10 días laborables (o 3 + 2), día de la prestación de ayuda para morir (art. 37.3.i), la donación pasa a la letra h y la suspensión por nacimiento a 20 semanas (Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación).
+- **Calendario de obligaciones:** declaran las retenciones del IRPF cada mes las empresas con más de 6.010.121,04 euros de volumen de operaciones (art. 71.3 del Reglamento del IVA), no las del registro de devolución mensual.
+
 ## [1.4.0] — 2026-12-09
 
 ### Added

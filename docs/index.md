@@ -85,7 +85,7 @@ Esta documentación es un **espejo de lectura** del repositorio público [Nucleo
 - [Qué hay que exponer en el tablón del centro de trabajo](checklist-tablon-centro-trabajo.md) · *nuevo en 1.4.0*
 - [Cuánto tiempo hay que conservar cada documento laboral](guia-plazos-conservacion-documentos-laborales.md)
 - [Guía: permisos, reducciones de jornada y suspensiones por cuidado (2026)](guia-permisos-laborales.md)
-- [Reducción de jornada por cuidado de hijos y familiares: lo que cambia el 23 de octubre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) · *nuevo en 1.4.0*
+- [Reducción de jornada por cuidado de hijos y familiares: cómo queda tras los cambios de octubre y noviembre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) · *nuevo en 1.4.0*
 - [Guía: cómo calcular las vacaciones proporcionales](guia-vacaciones-proporcionales.md)
 - [Checklist de alta de un nuevo empleado](checklist-alta-nuevo-empleado.md)
 - [Checklist de baja y finiquito](checklist-baja-y-finiquito.md)

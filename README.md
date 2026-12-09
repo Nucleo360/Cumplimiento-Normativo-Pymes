@@ -95,7 +95,7 @@ Las materias siguen el mapa de cumplimiento normativo de Nucleo360. Los document
 - [Qué hay que exponer en el tablón del centro de trabajo](checklist-tablon-centro-trabajo.md) · *nuevo en 1.4.0*
 - [Cuánto tiempo hay que conservar cada documento laboral](guia-plazos-conservacion-documentos-laborales.md)
 - [Guía: permisos, reducciones de jornada y suspensiones por cuidado (2026)](guia-permisos-laborales.md)
-- [Reducción de jornada por cuidado de hijos y familiares: lo que cambia el 23 de octubre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) · *nuevo en 1.4.0*
+- [Reducción de jornada por cuidado de hijos y familiares: cómo queda tras los cambios de octubre y noviembre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) · *nuevo en 1.4.0*
 - [Guía: cómo calcular las vacaciones proporcionales](guia-vacaciones-proporcionales.md)
 - [Checklist de alta de un nuevo empleado](checklist-alta-nuevo-empleado.md)
 - [Checklist de baja y finiquito](checklist-baja-y-finiquito.md)
@@ -164,13 +164,13 @@ Las materias siguen el mapa de cumplimiento normativo de Nucleo360. Los document
 | [Tiempo parcial: registro y horas complementarias](guia-tiempo-parcial-registro-y-horas-complementarias.md) | La obligación cuyo incumplimiento presume jornada completa |
 | [Registro retributivo y plan de igualdad](guia-registro-retributivo-y-plan-de-igualdad.md) | Obliga desde el primer empleado, sin umbral |
 | [Cuánto tiempo hay que conservar cada documento laboral](guia-plazos-conservacion-documentos-laborales.md) | Nóminas, cotización, registro, contabilidad, Hacienda, canal de denuncias y prevención · *nuevo en 1.3.0* |
-| [Permisos, reducciones de jornada y suspensiones por cuidado](guia-permisos-laborales.md) | Duraciones vigentes, incluidas las 19 semanas por nacimiento · *nuevo en 1.3.0* |
+| [Permisos, reducciones de jornada y suspensiones por cuidado](guia-permisos-laborales.md) | Duraciones vigentes, con las 20 semanas por nacimiento y el permiso por duelo (RD-ley 42/2026) |
 | [IA en la selección de personal: qué exige el Reglamento europeo y desde cuándo](guia-ia-seleccion-personal-reglamento-europeo.md) | Qué exige el Reglamento europeo de IA cuando una pyme usa IA para seleccionar personal, y desde cuándo (con el Ómnibus de 2026) · *nuevo en 1.4.0* |
 | [RGPD y biometría en el fichaje](guia-rgpd-biometria-fichaje.md) | Por qué fichar con huella o cara es un tratamiento de datos de categoría especial y qué exige el RGPD · *nuevo en 1.4.0* |
 | [Preguntas que no se pueden hacer en una entrevista de trabajo](guia-preguntas-prohibidas-entrevista-trabajo.md) | Qué no se puede preguntar en una entrevista y qué norma lo impide · *nuevo en 1.4.0* |
 | [Formación obligatoria por ley en la empresa](guia-formacion-obligatoria-por-ley.md) | La formación que la ley exige dar a la plantilla, materia a materia · *nuevo en 1.4.0* |
 | [Calendario de obligaciones laborales de una empresa](guia-calendario-obligaciones-laborales.md) | Las obligaciones laborales de una empresa ordenadas por fechas a lo largo del año · *nuevo en 1.4.0* |
-| [Reducción de jornada por cuidado de hijos y familiares: lo que cambia el 23 de octubre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) | Lo que cambia desde el 23 de octubre de 2026 con la Ley 4/2026, en una tabla de antes y después · *nuevo en 1.4.0* |
+| [Reducción de jornada por cuidado de hijos y familiares: cómo queda tras los cambios de octubre y noviembre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) | El art. 37.6 vigente tras la Ley 4/2026 y los RD-ley 31/2026 y 42/2026, en una tabla de antes y ahora · *nuevo en 1.4.0* |
 | [El registro horario digital todavía no existe: esto es lo que sí te obliga hoy](guia-registro-horario-digital-que-obliga-hoy.md) | El real decreto del registro digital no se ha publicado: qué obliga hoy (art. 34.9 ET) · *nuevo en 1.4.0* |
 
 ### 📖 Referencia

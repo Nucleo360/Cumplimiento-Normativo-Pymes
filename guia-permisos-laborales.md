@@ -4,9 +4,9 @@
 
 # Guía: permisos, reducciones de jornada y suspensiones por cuidado (2026)
 
-> Las duraciones vigentes de los permisos y ausencias del Estatuto de los Trabajadores, con el artículo de cada uno. Incluye la suspensión por nacimiento y cuidado del menor de **diecinueve semanas**.
+> Las duraciones vigentes de los permisos y ausencias del Estatuto de los Trabajadores, con el artículo de cada uno. Incluye la suspensión por nacimiento y cuidado del menor de **veinte semanas** y el permiso por duelo, con los cambios del Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación a 9 de diciembre).
 
-**Última actualización:** 09/10/2026 · **Licencia:** CC BY 4.0 · **Datos estructurados:** [Hugging Face](https://huggingface.co/datasets/Nucleo360/permisos-laborales-espana)
+**Última actualización:** 09/12/2026 · **Licencia:** CC BY 4.0 · **Datos estructurados:** [Hugging Face](https://huggingface.co/datasets/Nucleo360/permisos-laborales-espana)
 
 ---
 
@@ -22,20 +22,21 @@
 | --- | --- | --- | --- |
 | Matrimonio o registro de pareja de hecho | 15 días naturales | Retribuido | 37.3.a ET |
 | Accidente o enfermedad graves, hospitalización o intervención quirúrgica con reposo domiciliario de familiar hasta 2.º grado, pareja o conviviente que requiera cuidado | 5 días | Retribuido | 37.3.b ET |
-| Fallecimiento de cónyuge, pareja de hecho o pariente hasta 2.º grado | 2 días, más 2 si hay desplazamiento | Retribuido | 37.3.b bis ET |
+| Duelo por fallecimiento | 10 días laborables (cónyuge, pareja de hecho o pariente de 1.er grado de consanguinidad); 3 días laborables (1.er grado de afinidad o 2.º grado), más 2 si hay desplazamiento; se inicia dentro de las 4 semanas siguientes | Retribuido | 37.3.b bis ET |
 | Traslado del domicilio habitual | 1 día | Retribuido | 37.3.c ET |
 | Deber inexcusable de carácter público y personal, incluido el voto | Tiempo indispensable | Retribuido; se descuenta la indemnización que se cobre por el deber | 37.3.d ET |
 | Funciones sindicales o de representación | Según ley o convenio | Retribuido | 37.3.e ET |
 | Exámenes prenatales, preparación al parto y trámites previos de adopción, guarda o acogimiento | Tiempo indispensable, dentro de la jornada | Retribuido | 37.3.f ET |
 | Imposibilidad de llegar al trabajo por limitaciones de las autoridades o riesgo grave e inminente (catástrofe, fenómeno meteorológico adverso) | Hasta 4 días; después, mientras duren las circunstancias | Retribuido | 37.3.g ET |
-| Actos preparatorios de la donación de órganos o tejidos | Tiempo indispensable, dentro de la jornada | Retribuido | 37.3 ET (segunda letra g) |
+| Actos preparatorios de la donación de órganos o tejidos | Tiempo indispensable, dentro de la jornada | Retribuido | 37.3.h ET |
+| Acompañar a una persona en la prestación de ayuda para morir, si ella lo ha designado | El día en que se realice | Retribuido | 37.3.i ET |
 | Cuidado del lactante | 1 hora diaria hasta los 9 meses (o media hora de reducción, o acumulación en jornadas completas); hasta los 12 meses si ambos progenitores lo ejercen igual | Reducción proporcional del salario solo en la ampliación de 9 a 12 meses | 37.4 ET |
 | Nacimiento prematuro u hospitalización del neonato | 1 hora de ausencia, y reducción de hasta 2 horas | La reducción, con disminución proporcional | 37.5 ET |
-| Guarda legal de menor de 12 años o persona con discapacidad; cuidado de familiar hasta 2.º grado que no pueda valerse | Reducción de entre 1/8 y 1/2 de la jornada diaria | Disminución proporcional | 37.6 ET |
-| Cuidado de hijo o hija con cáncer u otra enfermedad grave | Reducción de al menos la mitad de la jornada, durante la hospitalización y el tratamiento continuado (con gran discapacidad o gran dependencia, puede mantenerse más allá de los límites de edad) | Disminución proporcional; la prestación de la Seguridad Social tiene sus propios límites de edad (art. 190.3 LGSS) | 37.6 ET, redacción de la Ley 4/2026 |
+| Guarda legal de menor de 12 años o persona con discapacidad; cuidado del cónyuge, pareja de hecho o familiar hasta 2.º grado que no pueda valerse por sí mismo, o que requiera cuidados paliativos | Reducción de entre 1/8 y 1/2 de la jornada diaria | Disminución proporcional | 37.6 ET |
+| Cuidado de hijo o hija con cáncer u otra enfermedad grave | Reducción de al menos la mitad de la jornada durante la hospitalización o tratamiento continuado: hasta los 18 años, ampliable a 23 y a 26 (discapacidad ≥ 65 %), y excepcionalmente más allá de 26 (discapacidad ≥ 65 % o grado III de dependencia, con convivencia). Ambos progenitores, de forma alternativa o simultánea | Disminución proporcional; la prestación de la Seguridad Social sigue los mismos límites de edad (art. 190.3 LGSS) | 37.6 ET, redacción del RD-ley 42/2026 |
 | Víctimas de violencia de género, violencia sexual o terrorismo | Reducción o reordenación del tiempo de trabajo; trabajo a distancia | La reducción, con disminución proporcional | 37.8 ET |
 | Fuerza mayor por motivos familiares urgentes (enfermedad o accidente) | El tiempo indispensable | Retribuidas las horas equivalentes a 4 días al año | 37.9 ET |
-| **Nacimiento y cuidado del menor** | **19 semanas** por progenitor (32 en monoparentalidad): 6 obligatorias tras el parto, 11 hasta los 12 meses y 2 hasta los 8 años | Suspensión del contrato; prestación de la Seguridad Social | 48.4 ET y 177 LGSS |
+| **Nacimiento y cuidado del menor** | **20 semanas** por progenitor (34 en monoparentalidad): 6 obligatorias, 11 hasta los 12 meses (22 en monoparentalidad) y 3 hasta los 8 años (6 en monoparentalidad). Para nacimientos desde el 26-11-2026; la semana adicional se puede pedir a partir del 1-3-2027 | Suspensión del contrato; prestación de la Seguridad Social | 48.4 ET y 177 LGSS |
 | Permiso parental | Hasta 8 semanas hasta que el menor cumpla 8 años; preaviso de 10 días | El artículo no prevé retribución | 48 bis ET |
 
 ## Lo que dice la ley, literal
@@ -44,7 +45,7 @@
 >
 > — Artículo 37.3 del Estatuto de los Trabajadores · [texto consolidado en el BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430)
 
-> «El nacimiento, que comprende el parto y el cuidado de menor, suspenderá el contrato de trabajo de la madre biológica y el del progenitor distinto de la madre biológica **durante diecinueve semanas**.»
+> «El nacimiento, que comprende el parto y el cuidado de menor, suspenderá el contrato de trabajo de la madre biológica y el del progenitor distinto de la madre biológica **durante veinte semanas**.»
 >
 > — Artículo 48.4 del Estatuto de los Trabajadores · [texto consolidado en el BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430)
 
