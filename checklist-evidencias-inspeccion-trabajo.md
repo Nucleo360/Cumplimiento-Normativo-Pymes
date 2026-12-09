@@ -24,7 +24,7 @@
 ## B · Fiabilidad del sistema
 
 - [ ] **5. Registro objetivo, fiable e inalterable**: no un Excel editable donde no se distingue el dato real del «ajuste».
-  *Con Nucleo360:* **registro inmutable**; el original nunca se borra.
+  *Con Nucleo360:* **registro con trazabilidad e historial de modificaciones**; el original nunca se borra.
 - [ ] **6. Trazabilidad de las correcciones**: quién corrigió, cuándo y por qué («corregir no es borrar»).
   *Con Nucleo360:* cada corrección exige **motivo y responsable** y queda registrada.
 - [ ] **7. Ubicación del fichaje** cuando aplique (personal móvil).

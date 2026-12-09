@@ -43,7 +43,7 @@
 5. **Define el flujo de incidencias**: quién solicita y quién aprueba cambios de turno, retrasos y horas extra.
 6. **Prueba piloto** con un equipo a turnos durante una rotación completa.
 7. **Despliega** al resto y **comunica** cómo fichar en cada turno.
-8. Genera un **informe de prueba para Inspección** y verifica el **registro inmutable**.
+8. Genera un **informe de prueba para Inspección** y verifica la **trazabilidad e historial de modificaciones**.
 
 ---
 

@@ -55,7 +55,7 @@ Protocolo obligatorio de prevención y actuación frente al acoso (LO 3/2007). L
 Acción de registrar un momento de la jornada (entrada, salida, pausa).
 *Ejemplo:* en Nucleo360 se ficha desde la aplicación web (ordenador o móvil) o por **WhatsApp** (planes Lite y Plus).
 
-### Registro inmutable
+### Registro con trazabilidad e historial de modificaciones
 Propiedad por la que los registros **no pueden reescribirse**: las correcciones se añaden con motivo y responsable, sin borrar el original. Es lo que diferencia un sistema fiable de un Excel.
 *Ejemplo:* si se corrige un olvido, el inspector ve el dato original y la corrección motivada.
 

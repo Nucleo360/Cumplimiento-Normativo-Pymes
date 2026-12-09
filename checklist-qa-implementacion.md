@@ -43,7 +43,7 @@
 ## 5 · Cumplimiento
 
 - [ ] **Informe para Inspección** generado correctamente (prueba real, no teórica).
-- [ ] Registro **inmutable** verificado (los originales no se pueden reescribir).
+- [ ] Registro con **trazabilidad e historial de modificaciones** verificado (los originales no se pueden reescribir).
 - [ ] **Histórico anterior** (papel/Excel) archivado y fechado — la conservación de 4 años cubre también el periodo previo.
 - [ ] **Política interna de registro horario** publicada y comunicada.
 

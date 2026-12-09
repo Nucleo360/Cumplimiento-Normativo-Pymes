@@ -69,7 +69,7 @@
 | Tirar el histórico viejo | Incumples la conservación de 4 años | Se archiva como respaldo fechado antes del corte |
 | Seguir editando el Excel «por si acaso» | Dos verdades; la Inspección desconfía | Fecha de corte clara: a partir de ahí, solo Nucleo360 |
 | Migrar sin fecha de corte | Días duplicados o sin registrar | Corte único y comunicado a la plantilla |
-| Registros editables sin rastro | No se distingue el real del «ajuste» | **Registro inmutable** con trazabilidad de correcciones |
+| Registros editables sin rastro | No se distingue el real del «ajuste» | **Registro con trazabilidad e historial** de cada corrección |
 
 > **Sanción de referencia:** el incumplimiento del registro horario es **infracción grave**, con multa de **751 € a 7.500 €** (LISOS, RD Leg. 5/2000).
 

@@ -35,7 +35,7 @@ Desde el **12 de mayo de 2019** (Real Decreto-ley 8/2019), **todas las empresas 
 
 ### 3 · Fiabilidad
 - [ ] El sistema es **objetivo, fiable e inalterable** (un Excel editable no lo es).
-  *Con Nucleo360:* **registro inmutable** con trazabilidad; las correcciones exigen motivo y responsable y no borran el original.
+  *Con Nucleo360:* **registro con trazabilidad e historial de modificaciones**; las correcciones exigen motivo y responsable y no borran el original.
 - [ ] Sabemos **quién, cuándo y por qué** modificó cualquier registro.
   *Con Nucleo360:* trazabilidad completa de cada acción.
 

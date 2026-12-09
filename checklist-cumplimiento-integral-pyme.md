@@ -19,7 +19,7 @@
 - [ ] Conservamos los registros **4 años** y podemos mostrarlos **en el acto** a la Inspección.
 - [ ] Cada empleado puede **consultar su registro**.
 
-*Con Nucleo360:* módulo de [Registro Horario](https://nucleo360.com/registro-horario/) en **todos los planes, incluido Basic (gratis)** — fichaje web/móvil/WhatsApp, registro inmutable e informe para Inspección en un clic. Checklist detallado [aquí](checklist-cumplimiento-registro-horario.md).
+*Con Nucleo360:* módulo de [Registro Horario](https://nucleo360.com/registro-horario/) en **todos los planes, incluido el plan Basic** — fichaje web/móvil/WhatsApp, registro con trazabilidad e historial de modificaciones e informe para Inspección en un clic. Checklist detallado [aquí](checklist-cumplimiento-registro-horario.md).
 
 ## Pata 2 · Canal de denuncias — obligatorio con 50+ empleados
 

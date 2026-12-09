@@ -55,7 +55,7 @@ Antes de empezar, ten a mano:
 ### Semana 3 — Despliegue y cierre
 
 9. **Comunica el cambio a toda la plantilla** (usa la plantilla de comunicación a empleados) y forma en cómo fichar.
-10. **Despliegue completo** + genera un **informe de prueba para Inspección** en un clic y verifica que todo queda registrado con **registro inmutable y trazabilidad**.
+10. **Despliegue completo** + genera un **informe de prueba para Inspección** en un clic y verifica que todo queda registrado con **trazabilidad e historial de modificaciones**.
 
 ---
 
@@ -67,7 +67,7 @@ Antes de empezar, ten a mano:
 - [ ] Pausas y jornada partida documentadas.
 - [ ] Permisos por rol correctos.
 - [ ] **Informe para Inspección** generado correctamente.
-- [ ] Registros **inmutables** y con trazabilidad de correcciones.
+- [ ] Registros con **trazabilidad e historial** de cada corrección.
 - [ ] Plantilla informada y sabiendo fichar.
 - [ ] Política interna de registro horario publicada.
 
@@ -77,7 +77,7 @@ Antes de empezar, ten a mano:
 
 | Error | Riesgo | Cómo se evita |
 | --- | --- | --- |
-| Seguir en **Excel/papel editable** | La Inspección no distingue el registro real de los «ajustes»; sanción | **Registro inmutable** y trazabilidad de cada corrección (quién, cuándo, motivo) |
+| Seguir en **Excel/papel editable** | La Inspección no distingue el registro real de los «ajustes»; sanción | **Trazabilidad e historial** de cada corrección (quién, cuándo, motivo) |
 | **No documentar pausas** ni jornada partida | Registro incompleto | Configuración de pausas y jornada partida |
 | **Biometría** sin base legal | Incumplimiento RGPD / criterio AEPD | Fichaje sin biometría intrusiva; control de accesos por rol |
 | No conservar los registros | Incumplimiento del art. 34.9 ET | **Conservación durante 4 años** |

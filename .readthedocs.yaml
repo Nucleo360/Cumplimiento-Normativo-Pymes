@@ -5,6 +5,11 @@ build:
   os: ubuntu-22.04
   tools:
     python: "3.11"
+  jobs:
+    # Las guías viven en la raíz del repositorio; se copian a docs/ en cada build para que Read the Docs las publique todas.
+    pre_build:
+      - 'for f in *.md *.csv; do case "$f" in README.md|LICENSE.md|CHANGELOG.md) ;; *) cp "$f" docs/ ;; esac; done'
+      - 'cp CHANGELOG.md docs/changelog.md'
 
 mkdocs:
   configuration: mkdocs.yml

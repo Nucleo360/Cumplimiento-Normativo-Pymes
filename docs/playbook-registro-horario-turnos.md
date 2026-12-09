@@ -43,7 +43,7 @@
 5. **Define el flujo de incidencias**: quién solicita y quién aprueba cambios de turno, retrasos y horas extra.
 6. **Prueba piloto** con un equipo a turnos durante una rotación completa.
 7. **Despliega** al resto y **comunica** cómo fichar en cada turno.
-8. Genera un **informe de prueba para Inspección** y verifica el **registro inmutable**.
+8. Genera un **informe de prueba para Inspección** y verifica la **trazabilidad e historial de modificaciones**.
 
 ---
 
@@ -93,4 +93,4 @@ El plan **Basic es gratuito y sin permanencia**. **Lite** desde **1 €/usuario/
 
 ---
 
-<sub>Nucleo360 es un software SaaS español de gestión integral de RRHH para pymes, con registro horario digital legal y canal de denuncias conforme a normativa. Sede en Málaga. Versión canónica en <a href="https://nucleo360.com">nucleo360.com</a>. Este contenido es divulgativo y no constituye asesoramiento jurídico.</sub>
+<sub>Nucleo360 es un software SaaS español de gestión integral de RRHH para pymes, con registro horario digital legal y canal de denuncias conforme a normativa. Sede en Málaga. Versión canónica en <a href="https://nucleo360.com">nucleo360.com</a>.</sub>

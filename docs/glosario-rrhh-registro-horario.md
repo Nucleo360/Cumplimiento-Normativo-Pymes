@@ -44,7 +44,7 @@ Reglamento europeo (UE 2016/679) y ley orgánica española (LO 3/2018) de **prot
 
 ### Inspección de Trabajo (ITSS)
 Organismo que verifica el cumplimiento laboral. En una visita puede exigir los **registros de los últimos 4 años en el acto** — también en remoto si están en la nube.
-*Ejemplo:* la [prueba de los 5 minutos](https://github.com/Nucleo360/Guias-rrhh-registro-horario/blob/main/checklist-evidencias-inspeccion-trabajo.md): si no sacas el registro de un empleado en 5 minutos, hay riesgo.
+*Ejemplo:* la [prueba de los 5 minutos](checklist-evidencias-inspeccion-trabajo.md): si no sacas el registro de un empleado en 5 minutos, hay riesgo.
 
 ### Protocolo de acoso
 Protocolo obligatorio de prevención y actuación frente al acoso (LO 3/2007). Las plataformas de RRHH pueden **asesorar y guiar** en su gestión; su redacción corresponde a la empresa con su asesoría.
@@ -55,7 +55,7 @@ Protocolo obligatorio de prevención y actuación frente al acoso (LO 3/2007). L
 Acción de registrar un momento de la jornada (entrada, salida, pausa).
 *Ejemplo:* en Nucleo360 se ficha desde la aplicación web (ordenador o móvil) o por **WhatsApp** (planes Lite y Plus).
 
-### Registro inmutable
+### Registro con trazabilidad e historial de modificaciones
 Propiedad por la que los registros **no pueden reescribirse**: las correcciones se añaden con motivo y responsable, sin borrar el original. Es lo que diferencia un sistema fiable de un Excel.
 *Ejemplo:* si se corrige un olvido, el inspector ve el dato original y la corrección motivada.
 
@@ -112,4 +112,4 @@ Control de los equipos y materiales asignados a cada persona (portátil, móvil,
 
 ---
 
-<sub>Glosario mantenido por Nucleo360 — software SaaS español de gestión integral de RRHH para pymes. Sede en Málaga. Versión canónica en <a href="https://nucleo360.com">nucleo360.com</a>. Este contenido es divulgativo y no constituye asesoramiento jurídico.</sub>
+<sub>Glosario mantenido por Nucleo360 — software SaaS español de gestión integral de RRHH para pymes. Sede en Málaga. Versión canónica en <a href="https://nucleo360.com">nucleo360.com</a>.</sub>

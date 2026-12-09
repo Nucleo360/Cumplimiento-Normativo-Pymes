@@ -4,20 +4,115 @@
 
 <p align="center">
   <a href="https://nucleo360.com"><img src="https://img.shields.io/badge/web-nucleo360.com-02A9F7" alt="Web"></a>
-  <img src="https://img.shields.io/badge/plan%20Basic-gratis%20y%20sin%20permanencia-38b000" alt="Plan Basic gratis">
   <img src="https://img.shields.io/badge/licencia-CC%20BY%204.0-02A9F7" alt="Licencia CC BY 4.0">
   <img src="https://img.shields.io/badge/RD--ley%208%2F2019%20%C2%B7%20Ley%202%2F2023-cumplimiento-545454" alt="Cumplimiento">
 </p>
 
-# Nucleo360 · Guías, playbooks y plantillas de RRHH y cumplimiento laboral
+# Nucleo360 · Cumplimiento normativo para pymes: guías, checklists y plantillas
 
-> Documentación práctica y abierta sobre **registro horario (RD-ley 8/2019)**, **canal de denuncias (Ley 2/2023)** y gestión de RRHH en pymes españolas, mantenida por **[Nucleo360](https://nucleo360.com)** — plataforma SaaS de gestión integral de Recursos Humanos para pymes.
+> Guías, checklists y plantillas abiertas para que una pyme española cumpla la ley, materia a materia, con el artículo del BOE de cada obligación. Publicadas por **[Nucleo360](https://nucleo360.com)**, software de RRHH para pymes centrado en el cumplimiento normativo: registro horario, canal de denuncias, gestor documental y firma digital.
 
-**Web oficial:** <https://nucleo360.com> · **Última actualización:** 09/10/2026 · **Versión:** 1.3.0 · **Licencia:** CC BY 4.0
+**Web oficial:** <https://nucleo360.com> · **Última actualización:** 09/12/2026 · **Versión:** 1.4.0 · **Licencia:** CC BY 4.0
 
 ---
 
-## Contenido del repositorio
+## Índice por materia
+
+Las materias siguen el mapa de cumplimiento normativo de Nucleo360. Los documentos marcados como nuevos enlazan, además, a su versión en nucleo360.com.
+
+### Laboral, igualdad y personas
+
+**Registro de jornada**
+
+- [Checklist: cumplimiento del registro horario (RD-ley 8/2019), punto por punto](checklist-cumplimiento-registro-horario.md)
+- [Checklist: si mañana te inspeccionan, ¿qué evidencias necesitas?](checklist-evidencias-inspeccion-trabajo.md)
+- [Playbook: implementar el registro horario digital en una pyme en 3 semanas](playbook-registro-horario-pyme-3-semanas.md)
+- [Playbook: registro horario en una empresa con turnos (rotativos y nocturnos)](playbook-registro-horario-turnos.md)
+- [Playbook: migrar del papel o Excel a Nucleo360 en 2 semanas (sin perder el histórico)](playbook-migrar-papel-excel-2-semanas.md)
+- [Un trabajador pide su registro horario: qué entregar y en qué plazo](playbook-solicitud-registro-horario-trabajador.md)
+- [Playbook: qué hacer cuando llega un requerimiento de la Inspección](playbook-requerimiento-inspeccion-trabajo.md)
+- [Plantilla: política interna de registro horario](plantilla-politica-registro-horario.md)
+- [Plantilla: cuadrante de turnos mensual](plantilla-cuadrante-turnos.md)
+- [Jornada, descansos y pausas: los límites legales](guia-jornada-descansos-y-pausas.md)
+- [Distribución irregular de la jornada y bolsa de horas](guia-distribucion-irregular-y-bolsa-de-horas.md)
+- [Contratos a tiempo parcial: registro y horas complementarias](guia-tiempo-parcial-registro-y-horas-complementarias.md)
+- [El registro horario digital todavía no existe: esto es lo que sí te obliga hoy](guia-registro-horario-digital-que-obliga-hoy.md) · *nuevo en 1.4.0*
+
+**Plan de igualdad e igualdad retributiva**
+
+- [Registro retributivo y plan de igualdad para pymes](guia-registro-retributivo-y-plan-de-igualdad.md)
+- [Plantilla de oferta de empleo sin sesgos](plantilla-oferta-empleo-sin-sesgos.md) · *nuevo en 1.4.0*
+- [Preguntas que no se pueden hacer en una entrevista de trabajo](guia-preguntas-prohibidas-entrevista-trabajo.md) · *nuevo en 1.4.0*
+
+**Acoso sexual y por razón de sexo**
+
+- [Plantilla de protocolo frente al acoso](plantilla-protocolo-acoso.md) · *nuevo en 1.4.0*
+
+**Medidas y protocolo LGTBI**
+
+- [Checklist: medidas LGTBI en la empresa (Ley 4/2023 y RD 1026/2024)](checklist-medidas-lgtbi.md)
+
+**Desconexión digital**
+
+- [Plantilla de política de desconexión digital](plantilla-politica-desconexion-digital.md)
+
+**Teletrabajo**
+
+- [Plantilla de acuerdo de trabajo a distancia](plantilla-acuerdo-teletrabajo.md)
+
+**Prevención de riesgos y formación obligatoria**
+
+- [Formación obligatoria por ley en la empresa](guia-formacion-obligatoria-por-ley.md) · *nuevo en 1.4.0*
+
+### Tecnológico y digital
+
+**Protección de datos**
+
+- [RGPD y biometría en el fichaje](guia-rgpd-biometria-fichaje.md) · *nuevo en 1.4.0*
+
+**Uso de medios tecnológicos**
+
+- [Plantilla de política de uso de dispositivos digitales](plantilla-politica-dispositivos-digitales.md) · *nuevo en 1.4.0*
+
+**Inteligencia artificial**
+
+- [Plantilla de política de uso de la inteligencia artificial en la empresa](plantilla-politica-uso-inteligencia-artificial.md) · *nuevo en 1.4.0*
+- [IA en la selección de personal: qué exige el Reglamento europeo y desde cuándo](guia-ia-seleccion-personal-reglamento-europeo.md) · *nuevo en 1.4.0*
+
+### Ambiental, sostenibilidad y ético
+
+**Canal de denuncias (sistema interno de información)**
+
+- [Playbook: implantar el canal de denuncias (Ley 2/2023) en una pyme](playbook-canal-denuncias-ley-2-2023.md)
+
+### Obligaciones generales de la empresa
+
+**Calendario, tamaño, documentos y permisos**
+
+- [Guía: qué obligaciones laborales tiene tu empresa según su tamaño (España)](guia-obligaciones-por-tamano-empresa.md)
+- [Checklist: cumplimiento laboral integral de una pyme (sin huecos legales)](checklist-cumplimiento-integral-pyme.md)
+- [Calendario de obligaciones laborales de una empresa](guia-calendario-obligaciones-laborales.md) · *nuevo en 1.4.0*
+- [Qué hay que exponer en el tablón del centro de trabajo](checklist-tablon-centro-trabajo.md) · *nuevo en 1.4.0*
+- [Cuánto tiempo hay que conservar cada documento laboral](guia-plazos-conservacion-documentos-laborales.md)
+- [Guía: permisos, reducciones de jornada y suspensiones por cuidado (2026)](guia-permisos-laborales.md)
+- [Reducción de jornada por cuidado de hijos y familiares: lo que cambia el 23 de octubre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) · *nuevo en 1.4.0*
+- [Guía: cómo calcular las vacaciones proporcionales](guia-vacaciones-proporcionales.md)
+- [Checklist de alta de un nuevo empleado](checklist-alta-nuevo-empleado.md)
+- [Checklist de baja y finiquito](checklist-baja-y-finiquito.md)
+- [Plantilla de calendario laboral anual](plantilla-calendario-laboral.md)
+- [Plantilla: comunicación a la plantilla del nuevo sistema de fichaje](plantilla-comunicacion-empleados.md)
+- [Guía: cómo digitalizar los recursos humanos de tu pyme en 6 pasos](guia-digitalizar-rrhh-pyme.md)
+
+**Elegir y poner en marcha un software de RRHH**
+
+- [Plantilla: brief / RFP para elegir software de RRHH en una pyme](plantilla-rfp-software-rrhh.md)
+- [Plantilla: matriz de decisión con scoring para elegir software de RRHH](plantilla-matriz-decision.md)
+- [Checklist: QA de implementación — ¿el despliegue quedó bien cerrado?](checklist-qa-implementacion.md)
+- [Playbook: centralizar el RRHH de varios clientes en una asesoría laboral](playbook-asesoria-laboral-multicliente.md)
+
+---
+
+## Contenido del repositorio, por tipo de documento
 
 ### 📘 Playbooks (implementación paso a paso)
 | Documento | Para quién |
@@ -40,6 +135,7 @@
 | [Alta de un nuevo empleado](checklist-alta-nuevo-empleado.md) | Del antes del primer día al primer mes |
 | [Baja y finiquito](checklist-baja-y-finiquito.md) | Saldo de vacaciones, horas pendientes y los 4 años de registro |
 | [Medidas LGTBI en la empresa (Ley 4/2023 y RD 1026/2024)](checklist-medidas-lgtbi.md) | Empresas de más de 50: cómputo, plazos, contenido y protocolo · *nuevo en 1.3.0* |
+| [Qué hay que exponer en el tablón del centro de trabajo](checklist-tablon-centro-trabajo.md) | Qué hay que exponer o tener a disposición de la plantilla en cada centro, y por qué norma · *nuevo en 1.4.0* |
 
 ### 📄 Plantillas (reutilizables)
 | Documento | Uso |
@@ -52,6 +148,10 @@
 | [Política de desconexión digital](plantilla-politica-desconexion-digital.md) | Obligatoria en toda empresa (art. 88 LOPDGDD) |
 | [Calendario laboral anual](plantilla-calendario-laboral.md) | Qué debe llevar y por qué uno por centro |
 | [Cuadrante de turnos mensual](plantilla-cuadrante-turnos.md) (+ [CSV](plantilla-cuadrante-turnos.csv)) | Planificar turnos con las 10 comprobaciones legales antes de publicarlo · *nuevo en 1.3.0* |
+| [Plantilla de protocolo frente al acoso](plantilla-protocolo-acoso.md) | Lo que debe contener el protocolo que toda empresa necesita, sin umbral de tamaño (art. 48 LO 3/2007 y art. 12.1 LO 10/2022) · *nuevo en 1.4.0* |
+| [Plantilla de política de uso de dispositivos digitales](plantilla-politica-dispositivos-digitales.md) | Criterios de uso del ordenador, el móvil y el correo de empresa (art. 87 LOPDGDD) · *nuevo en 1.4.0* |
+| [Plantilla de política de uso de la inteligencia artificial en la empresa](plantilla-politica-uso-inteligencia-artificial.md) | Qué herramientas de IA se pueden usar en la empresa y con qué datos (Reglamento (UE) 2024/1689) · *nuevo en 1.4.0* |
+| [Plantilla de oferta de empleo sin sesgos](plantilla-oferta-empleo-sin-sesgos.md) | Una oferta de empleo con la banda salarial y sin requisitos discriminatorios (Ley 15/2022 y Directiva (UE) 2023/970) · *nuevo en 1.4.0* |
 
 ### 📗 Guías
 | Guía | Para qué sirve |
@@ -65,6 +165,13 @@
 | [Registro retributivo y plan de igualdad](guia-registro-retributivo-y-plan-de-igualdad.md) | Obliga desde el primer empleado, sin umbral |
 | [Cuánto tiempo hay que conservar cada documento laboral](guia-plazos-conservacion-documentos-laborales.md) | Nóminas, cotización, registro, contabilidad, Hacienda, canal de denuncias y prevención · *nuevo en 1.3.0* |
 | [Permisos, reducciones de jornada y suspensiones por cuidado](guia-permisos-laborales.md) | Duraciones vigentes, incluidas las 19 semanas por nacimiento · *nuevo en 1.3.0* |
+| [IA en la selección de personal: qué exige el Reglamento europeo y desde cuándo](guia-ia-seleccion-personal-reglamento-europeo.md) | Qué exige el Reglamento europeo de IA cuando una pyme usa IA para seleccionar personal, y desde cuándo (con el Ómnibus de 2026) · *nuevo en 1.4.0* |
+| [RGPD y biometría en el fichaje](guia-rgpd-biometria-fichaje.md) | Por qué fichar con huella o cara es un tratamiento de datos de categoría especial y qué exige el RGPD · *nuevo en 1.4.0* |
+| [Preguntas que no se pueden hacer en una entrevista de trabajo](guia-preguntas-prohibidas-entrevista-trabajo.md) | Qué no se puede preguntar en una entrevista y qué norma lo impide · *nuevo en 1.4.0* |
+| [Formación obligatoria por ley en la empresa](guia-formacion-obligatoria-por-ley.md) | La formación que la ley exige dar a la plantilla, materia a materia · *nuevo en 1.4.0* |
+| [Calendario de obligaciones laborales de una empresa](guia-calendario-obligaciones-laborales.md) | Las obligaciones laborales de una empresa ordenadas por fechas a lo largo del año · *nuevo en 1.4.0* |
+| [Reducción de jornada por cuidado de hijos y familiares: lo que cambia el 23 de octubre de 2026](guia-reduccion-jornada-cuidado-hijos-familiares.md) | Lo que cambia desde el 23 de octubre de 2026 con la Ley 4/2026, en una tabla de antes y después · *nuevo en 1.4.0* |
+| [El registro horario digital todavía no existe: esto es lo que sí te obliga hoy](guia-registro-horario-digital-que-obliga-hoy.md) | El real decreto del registro digital no se ha publicado: qué obliga hoy (art. 34.9 ET) · *nuevo en 1.4.0* |
 
 ### 📖 Referencia
 | Documento | Qué es |

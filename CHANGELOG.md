@@ -11,6 +11,26 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.0/); fech
 - Guías de horas extraordinarias, absentismo y KPIs de RRHH.
 - Calendario laboral 2027 (en Markdown y en `.ics`), en cuanto se publique en el BOE la resolución de fiestas laborales.
 
+## [1.4.0] — 2026-12-09
+
+### Added
+
+- **Doce documentos nuevos de cumplimiento normativo**, publicados antes en nucleo360.com/recursos: protocolo frente al acoso; políticas de uso de dispositivos digitales y de inteligencia artificial; oferta de empleo sin sesgos; qué exponer en el tablón del centro de trabajo; IA en la selección de personal (Reglamento (UE) 2024/1689 y Ómnibus 2026/1744); RGPD y biometría en el fichaje; preguntas prohibidas en una entrevista; formación obligatoria por ley; calendario de obligaciones laborales; reducción de jornada por cuidado tras la Ley 4/2026; y qué obliga hoy en el registro horario mientras no exista el real decreto del registro digital.
+- **Índice por materia** en el README y en Read the Docs, con las materias del mapa de cumplimiento normativo de Nucleo360.
+
+### Changed
+
+- El repositorio se llama ahora **Cumplimiento-Normativo-Pymes** y vive en la organización Nucleo360 (https://github.com/Nucleo360/Cumplimiento-Normativo-Pymes). Las direcciones anteriores redirigen a la nueva.
+- Read the Docs publica todas las guías, no solo cuatro: se copian a `docs/` en cada build.
+- «Registro inmutable» pasa a «registro con trazabilidad e historial de modificaciones» en todos los documentos, y «RD 8/2019» a «RD-ley 8/2019».
+
+### Fixed (9-12-2026, ya publicados en main)
+
+- Ley 2/2023: las empresas de 250 o más trabajadores quedaron obligadas el **13 de junio de 2023** (no el 17), y el nombre oficial es Autoridad Independiente de Protección **del** Informante.
+- Acoso: el deber de arbitrar procedimientos está en el **art. 12.1 de la LO 10/2022**; el art. 48 de la LO 3/2007 obliga a promover condiciones de trabajo.
+- Descanso entre jornadas: 12 horas como regla general, con la reducción a 7 horas el día del cambio de turno (**art. 19.2 del RD 1561/1995**).
+- Reducción por cuidado de hijo o hija con cáncer u otra enfermedad grave, según la redacción del art. 37.6 ET de la **Ley 4/2026**.
+
 ## [1.3.0] — 2026-10-09
 
 ### Added
