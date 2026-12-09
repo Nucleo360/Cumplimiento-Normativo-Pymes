@@ -52,7 +52,7 @@ Digitalizar la gestión documental significa entregar cada documento a la person
 
 ## Paso 4 · El canal de denuncias (si tienes 50 o más personas)
 
-Si tu empresa tiene **50 o más personas trabajadoras**, la [Ley 2/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-4513) te obliga a tener un canal de denuncias interno: exigible a las de 250 o más desde el **17 de junio de 2023**, y a las de 50 a 249 desde el **1 de diciembre de 2023**. En ciertos sectores regulados es obligatorio sin importar el tamaño. El organismo competente es la **Autoridad Independiente de Protección del Informante (A.A.I.)**, y las sanciones para personas jurídicas llegan hasta **1.000.000 €**.
+Si tu empresa tiene **50 o más personas trabajadoras**, la [Ley 2/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-4513) te obliga a tener un canal de denuncias interno: exigible a las de 250 o más desde el **13 de junio de 2023**, y a las de 50 a 249 desde el **1 de diciembre de 2023**. En ciertos sectores regulados es obligatorio sin importar el tamaño. El organismo competente es la **Autoridad Independiente de Protección del Informante (A.A.I.)**, y las sanciones para personas jurídicas llegan hasta **1.000.000 €**.
 
 Un canal digital bien planteado garantiza la confidencialidad, deja constancia de los plazos de respuesta (acuse en 7 días, respuesta en 3 meses) y evita improvisar un procedimiento el día que llega la primera comunicación.
 
