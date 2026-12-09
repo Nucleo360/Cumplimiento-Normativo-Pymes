@@ -99,7 +99,7 @@ Nueve horas ordinarias de trabajo efectivo, salvo que el convenio colectivo o, e
 
 ### ¿Cuántas horas de descanso hay que dejar entre dos jornadas?
 
-Un mínimo de 12 horas entre el final de una jornada y el comienzo de la siguiente. Ninguna otra distribución del tiempo de trabajo puede reducir ese descanso.
+Un mínimo de 12 horas entre el final de una jornada y el comienzo de la siguiente, como regla general (art. 34.3 ET). En el trabajo a turnos, el día del cambio de turno puede reducirse hasta un mínimo de 7 horas, compensando la diferencia hasta las 12 en los días inmediatamente siguientes (art. 19.2 del RD 1561/1995).
 
 ### ¿La pausa del bocadillo se paga?
 
