@@ -24,7 +24,7 @@ Artículo 56.1 del Real Decreto 1415/2004 · [texto consolidado en el BOE](https
 |---|---|---|
 | Declarar e ingresar las retenciones del IRPF practicadas en el trimestre anterior | Los veinte primeros días naturales de abril, julio, octubre y enero | Art. 108.1 del Real Decreto 439/2007 |
 
-Mensual o trimestral. Lo trimestral es la regla general. Pasan a declarar mes a mes las empresas que están en el registro de devolución mensual del IVA o que superan el volumen de operaciones que fija el Reglamento del IVA, y las Administraciones públicas con un presupuesto anual superior a seis millones de euros.
+Mensual o trimestral. Lo trimestral es la regla general. Pasan a declarar mes a mes las empresas cuyo volumen de operaciones del año anterior superó 6.010.121,04 euros (artículo 71.3, números 1.º y 2.º, del Reglamento del IVA), y las Administraciones públicas con un presupuesto anual superior a seis millones de euros.
 
 ## Cada año
 
@@ -78,7 +78,7 @@ Dentro del mes siguiente al que corresponda su devengo, salvo que la norma de un
 
 ### ¿Cuándo se presentan las retenciones del IRPF de las nóminas?
 
-Con carácter general, en los veinte primeros días naturales de abril, julio, octubre y enero, por el trimestre anterior. Las empresas incluidas en el registro de devolución mensual del IVA o que superan el volumen de operaciones del Reglamento del IVA declaran mes a mes, también en los veinte primeros días naturales (artículo 108.1 del Real Decreto 439/2007).
+Con carácter general, en los veinte primeros días naturales de abril, julio, octubre y enero, por el trimestre anterior. Las empresas cuyo volumen de operaciones del año anterior superó 6.010.121,04 euros (artículo 71.3 del Reglamento del IVA) declaran mes a mes, también en los veinte primeros días naturales (artículo 108.1 del Real Decreto 439/2007).
 
 ### ¿Con cuánta antelación hay que comunicar las vacaciones?
 
