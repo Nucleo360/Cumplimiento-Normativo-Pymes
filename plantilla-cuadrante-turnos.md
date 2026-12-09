@@ -48,7 +48,7 @@ Una fila por persona y semana. En la hoja de cálculo hay una columna por día.
 
 Son los límites generales del Estatuto de los Trabajadores. Tu convenio puede mejorarlos, y el Real Decreto 1561/1995 fija especialidades para algunos sectores (art. 34.7 ET).
 
-- [ ] **12 horas de descanso entre jornadas**, como mínimo, también en los cambios de turno (art. 34.3).
+- [ ] **12 horas de descanso entre jornadas** como regla general (art. 34.3 ET). El día del cambio de turno puede bajar hasta **7 horas**, compensando la diferencia hasta 12 en los días siguientes (art. 19.2 del RD 1561/1995).
 - [ ] **No más de 9 horas ordinarias de trabajo efectivo al día**, salvo otra distribución pactada en convenio o acuerdo (art. 34.3). Menores de 18 años: máximo 8 (art. 34.3).
 - [ ] **Descanso semanal de día y medio ininterrumpido**, que puede acumularse por periodos de hasta 14 días (art. 37.1). Menores de 18 años: dos días (art. 37.1).
 - [ ] **Pausa de 15 minutos** en las jornadas continuadas de más de 6 horas (art. 34.4). Menores de 18 años: 30 minutos si pasan de 4 horas y media.
