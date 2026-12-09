@@ -31,11 +31,11 @@ Ley de Infracciones y Sanciones en el Orden Social: define las multas laborales.
 *Ejemplo:* fichar «de memoria» a final de mes puede acabar en ese rango de multa.
 
 ### Ley 2/2023 (canal de denuncias)
-Ley que obliga a disponer de un **canal de denuncias interno**: empresas de **250+ empleados** desde el 17/06/2023 y de **50-249** desde el 01/12/2023; también ciertos sectores regulados **sin importar el tamaño**. Sanciones de hasta **100.000 € (leves), 600.000 € (graves) y 1.000.000 € (muy graves)**.
+Ley que obliga a disponer de un **canal de denuncias interno**: empresas de **250+ empleados** desde el 13/06/2023 y de **50-249** desde el 01/12/2023; también ciertos sectores regulados **sin importar el tamaño**. Sanciones de hasta **100.000 € (leves), 600.000 € (graves) y 1.000.000 € (muy graves)**.
 *Ejemplo:* una empresa de 60 empleados sin canal de denuncias está incumpliendo desde diciembre de 2023.
 *Fuente:* BOE-A-2023-4513.
 
-### AAI (Autoridad Independiente de Protección al Informante)
+### AAI (Autoridad Independiente de Protección del Informante)
 Organismo competente para supervisar el cumplimiento de la Ley 2/2023 y sancionar las infracciones.
 
 ### RGPD y LOPDGDD
